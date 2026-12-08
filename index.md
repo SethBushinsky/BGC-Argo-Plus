@@ -19,7 +19,7 @@ excerpt: A dataset containing all available biogeochemical Argo data with a seco
 The **BGC-Argo+ dataset** is a product of the HI-Cycles group at the University of Hawaiʻi at Mānoa, led by Seth Bushinsky. Our group began work on this product in October of 2023 to develop a global float data product that represented our combined group efforts to make the biogeochemical data as "good" and useable as possible. This effort included several main components:
 
 - Find and remove outliers from the oxygen, nitrate, pH, temperature, or salinity data currently in the "ADJUSTED" float data
-    - details about specific types of outliers removed and the approach followed can be found in Bushinsky et al. ([submitted to ESSD](/assets/images/BGC_Argo_Plus_Dataset_Manuscript-submission.pdf)). 
+    - details about specific types of outliers removed and the approach followed can be found in the data description paper:  ([Bushinsky et al. 2026, ESSD](https://essd.copernicus.org/articles/18/9429/2026/)). 
 
 - Calculate common derived or ancillary parameters
 
