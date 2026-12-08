@@ -6,3 +6,6 @@ To update the BGC-Argo+ website after a new set of processing:
     - from that table, create a markdown page containing all float metadata
     - Make new markdown pages for each float (will automatically read in figure titles)
     - Copy figures into ftp site after first deleting old figures. Do this from the lab-pc or your desktop, but not remotely as it will be too slow
+
+Live-view editing:
+bundle exec jekyll serve --livereload --config _config.yml,_config_dev.yml --destination /tmp/bgc_site                                                                    

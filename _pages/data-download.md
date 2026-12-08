@@ -11,10 +11,9 @@ author_profile: false
 # breadcrumbs: true
 ---
 
-**We have submitted the BGC-Argo+ manuscript to ESSD:**\
-**- Manuscript [Preprint](https://doi.org/10.5194/essd-2026-311)**\
-**- Revised [dataset archive](https://doi.org/10.5281/zenodo.22839721)**\
-**- Revised [code archive](https://doi.org/10.5281/zenodo.19705309)**
+**- Dataset description paper: [ESSD](https://essd.copernicus.org/articles/18/9429/2026/)**\
+**- Zenodo [archive](https://doi.org/10.5281/zenodo.22839721)**\
+**- Processing code [archive](https://zenodo.org/records/22950420)**
 
 
 # Data files - v1.0
